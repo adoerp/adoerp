@@ -2,10 +2,10 @@
   {
     "id": "2026-12-18-guncelleme",
     "tur": "guncelleme",
-    "baslik": "Sürüm 1.0.0.0 yayınlandı",
-    "metin": "Yazıcı seçimi ve etiket basımı iyileştirildi. Güncellemek için programı yeniden başlatın.",
+    "baslik": "Sürüm 1.0.2 yayınlandı",
+    "metin": "Yazıcı seçimi ve etiket basımı iyileştirildi. Güncellemek yeni exe ile kurul yapın.",
     "tarih": "2026-12-18",
-    "link": "https://example.com/surum-notlari",
+    "link": "",
     "sabit": true
   },
   {
@@ -15,22 +15,5 @@
     "metin": "Güncelleme, yeni özellik ve kampanya haberlerini artık buradan paylaşacağız."
     ,
     "tarih": "2026-12-15"
-  },
-  {
-    "id": "2026-12-10-kampanya",
-    "tur": "kampanya",
-    "baslik": "Yıl sonu kampanyası: yıllık lisansta %20 indirim",
-    "metin": "31 Aralık'a kadar geçerlidir. Ayrıntı için bizimle iletişime geçin.",
-    "tarih": "2026-12-10",
-    "bitis": "2026-12-31",
-    "link": "https://example.com/kampanya"
-  },
-  {
-    "id": "2026-12-01-genel",
-    "tur": "genel",
-    "baslik": "Yılbaşı tatilinde destek saatleri",
-    "metin": "31 Aralık ve 1 Ocak tarihlerinde destek hattımız kapalıdır.",
-    "tarih": "2026-12-01",
-    "bitis": "2027-01-02"
   }
 ]
