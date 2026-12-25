@@ -1,0 +1,39 @@
+{
+  "surumler": [
+    {
+      "surum": "1.0.2",
+      "durum": "Yakında",
+      "ozet": "Excel'den veri aktarımı, ek bilgisayardan satış ve Hızlı Satış'ta ürün görselleri.",
+      "maddeler": [
+        { "tur": "yeni", "metin": "Veri Aktarım Sihirbazı: Cari / Tedarikçi › Marj › Stok › Satış › Borç adımlarıyla Excel'den tek yolculukta aktarım (Ayarlar › Sistem)." },
+        { "tur": "yeni", "metin": "Akıllı Excel aktarımı: Cari, Stok ve Satış dosyalarında sütunlar otomatik eşleşir, hatalı satırlar aktarımdan önce gösterilir." },
+        { "tur": "yeni", "metin": "Diğer bilgisayardan taslak satış: ek bilgisayarlar şifreli ortak klasör (OneDrive / Drive / Dropbox) üzerinden taslak satış ve yeni müşteri gönderir, ana bilgisayar onaylar." },
+        { "tur": "yeni", "metin": "Hızlı Satış: ürün kartında görsel, kart boyutu (1x–4x), görseli düzenleme ekranı ve sıralama menüsü." },
+        { "tur": "yeni", "metin": "Zamanlı otomatik yedek ve ikinci yedek klasörü." },
+        { "tur": "yeni", "metin": "Hata paketi: sorun yaşadığınızda günlük kayıtları tek dosyada toplanır, destek ekibine kolayca iletilir." },
+        { "tur": "yeni", "metin": "Lisans bitişi yaklaşınca hatırlatma." },
+        { "tur": "yeni", "metin": "Duyurular: fiyat listesi ve sürüm yenilikleri ekranları; yeni duyuru gelince bildirim." },
+        { "tur": "iyilestirme", "metin": "Ana menü: kartların üzerine gelince açılım, KASA kısayol menüsü, daha net simgeler." },
+        { "tur": "iyilestirme", "metin": "Stok Excel dosyası üzerine yazılmadan önce otomatik yedeği alınır." },
+        { "tur": "iyilestirme", "metin": "PDF raporlarında yazı tipi ve düzen iyileştirmeleri." },
+        { "tur": "iyilestirme", "metin": "Ayarlar ekranında sol menü daha derli toplu." },
+        { "tur": "duzeltme", "metin": "Eski Windows sürümlerinde bazı simgelerin kutu (▯) olarak görünmesi düzeltildi (gömülü emoji yazı tipi)." }
+      ]
+    },
+    {
+      "surum": "1.0.1",
+      "tarih": "2026-12-22",
+      "ozet": "İlk canlı sürüm.",
+      "maddeler": [
+        { "tur": "yeni", "metin": "İmzalı kurulum paketi ve kaldırıcı." },
+        { "tur": "yeni", "metin": "Lisans: makine koduna bağlı lisans yükleme, deneme süresi, süre bitince salt-okunur kullanım." },
+        { "tur": "yeni", "metin": "Şifreli yedek alma ve geri yükleme." },
+        { "tur": "yeni", "metin": "Ana menüde Duyurular ve Piyasa Özeti." },
+        { "tur": "yeni", "metin": "Hızlı Satış: ürün sabitleme ve son dokunulan ürün vurgusu." },
+        { "tur": "iyilestirme", "metin": "Hızlı Satış ürün kutuları eşit boyutta." },
+        { "tur": "iyilestirme", "metin": "İlk kurulum ekranında zorunlu alanlar belirgin, etiketler düzeltildi." },
+        { "tur": "duzeltme", "metin": "İptal edilmiş satış artık düzenlenemez." }
+      ]
+    }
+  ]
+}
