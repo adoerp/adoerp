@@ -10,7 +10,7 @@
       "durum": "Planlanan",
       "ozet": "Sıradaki sürümde üzerinde çalışılacak başlıklar. İstek ve önerilerinizi \"Bir istekte bulun\" ile iletebilirsiniz.",
       "maddeler": [
-        { "tur": "yeni", "metin": "POS cihazı entegrasyonları: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
+        { "tur": "yeni", "metin": "POS cihazı entegrasyonları + ÖKC: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
         { "tur": "yeni", "metin": "Otomatik güncelleme: \"Yeni sürüm var\" bildirimi ve tek tıkla güncelleme." },
         { "tur": "yeni", "metin": "Bulut yedek: şifreli yedeğin buluta kopyalanması, 30 günlük geçmiş." },
         { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." }
@@ -18,7 +18,7 @@
     },
     {
       "surum": "1.0.2",
-      "durum": "Yakında",
+      "durum": "Yayında",
       "ozet": "Excel'den veri aktarımı, ek bilgisayardan satış ve Hızlı Satış'ta ürün görselleri.",
       "maddeler": [
         { "tur": "yeni", "metin": "Veri Aktarım Sihirbazı: Cari / Tedarikçi › Marj › Stok › Satış › Borç adımlarıyla Excel'den tek yolculukta aktarım (Ayarlar › Sistem)." },
