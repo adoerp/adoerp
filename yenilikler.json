@@ -1,5 +1,21 @@
 {
+  "iletisim": {
+    "telefon": "0539 852 86 51",
+    "whatsapp": "905398528651",
+    "eposta": "adougles92@gmail.com"
+  },
   "surumler": [
+    {
+      "surum": "1.0.3",
+      "durum": "Planlanan",
+      "ozet": "Sıradaki sürümde üzerinde çalışılacak başlıklar. İstek ve önerilerinizi \"Bir istekte bulun\" ile iletebilirsiniz.",
+      "maddeler": [
+        { "tur": "yeni", "metin": "POS cihazı entegrasyonları: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
+        { "tur": "yeni", "metin": "Otomatik güncelleme: \"Yeni sürüm var\" bildirimi ve tek tıkla güncelleme." },
+        { "tur": "yeni", "metin": "Bulut yedek: şifreli yedeğin buluta kopyalanması, 30 günlük geçmiş." },
+        { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." }
+      ]
+    },
     {
       "surum": "1.0.2",
       "durum": "Yakında",
@@ -13,8 +29,10 @@
         { "tur": "yeni", "metin": "Hata paketi: sorun yaşadığınızda günlük kayıtları tek dosyada toplanır, destek ekibine kolayca iletilir." },
         { "tur": "yeni", "metin": "Lisans bitişi yaklaşınca hatırlatma." },
         { "tur": "yeni", "metin": "Duyurular: fiyat listesi ve sürüm yenilikleri ekranları; yeni duyuru gelince bildirim." },
+        { "tur": "yeni", "metin": "Satış ekranında Borç / Alacak akışı ve Satış Listesi'nden doğrudan Cariye Git." },
+        { "tur": "iyilestirme", "metin": "Salt okunur modda (süre dolunca) yazma düğmeleri pasif olur; kayıt yapılamaz." },
         { "tur": "iyilestirme", "metin": "Ana menü: kartların üzerine gelince açılım, KASA kısayol menüsü, daha net simgeler." },
-        { "tur": "iyilestirme", "metin": "Stok Excel dosyası üzerine yazılmadan önce otomatik yedeği alınır." },
+        { "tur": "iyilestirme", "metin": "Excel dosyası üzerine yazılmadan önce (stok ve aktarım dosyaları) otomatik yedek alınır." },
         { "tur": "iyilestirme", "metin": "PDF raporlarında yazı tipi ve düzen iyileştirmeleri." },
         { "tur": "iyilestirme", "metin": "Ayarlar ekranında sol menü daha derli toplu." },
         { "tur": "duzeltme", "metin": "Eski Windows sürümlerinde bazı simgelerin kutu (▯) olarak görünmesi düzeltildi (gömülü emoji yazı tipi)." }
