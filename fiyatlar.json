@@ -10,7 +10,7 @@
   },
   "moduller": [
     { "simge": "💰", "ad": "Satış", "ekranlar": "Satış Ekranı · Hızlı Satış Ekranı · Gelişmiş Arama" },
-    { "simge": "📦", "ad": "Stok", "ekranlar": "Stok Kartları · Etiket · Sipariş Listesi" },
+    { "simge": "📦", "ad": "Stok", "ekranlar": "Stok Kartları · Raf Etiket · Sipariş Listesi" },
     { "simge": "👤", "ad": "Cari", "ekranlar": "Müşteri / Tedarikçi · Borç / Alacak · WhatsApp Hatırlatma" },
     { "simge": "💵", "ad": "Kasa", "ekranlar": "Gün Sonu (Z) · Kasa Hareketleri · Personel" },
     { "simge": "📄", "ad": "Rapor", "ekranlar": "Genel Pano · PDF Raporlar · Log Takip" },
