@@ -19,26 +19,32 @@
     { "simge": "⚙️", "ad": "Sistem", "ekranlar": "Yedekleme · Kullanıcı / Yetki · Excel Aktarım" }
   ],
   "paketler": [
-    {
-      "ad": "Tek PC",
-      "aciklama": "Tek bilgisayarda tüm özellikler",
-      "aylik": 800,
-      "yillik": 8000,
-      "besYillikToplam": 30000
-    },
-    {
-      "ad": "Ana PC + 2 PC",
-      "aciklama": "Ana bilgisayar ve 2 Ek bilgisayar (Eklerde Sadece Satış)",
-      "aylik": 1000,
-      "yillik": 10000,
-      "besYillikToplam": 36000
-    },
-    {
-      "ad": "Ana PC + 5 PC",
-      "aciklama": "Ana bilgisayar ve 5 Ek bilgisayar (Eklerde Sadece Satış)",
-      "aylik": 1750,
-      "yillik": 17500,
-      "besYillikToplam": 46500
-    }
+   {
+    "ad": "Tek Bilgisayar",
+    "aciklama": "Tek bilgisayarda tüm özellikler",
+    "aylik": 800,
+    "yillik": 6490,
+    "yillikAylikKarsiligi": 541,
+    "yillikTasarruf": 3110,
+    "besYillikToplam": 32450
+  },
+  {
+    "ad": "Tek Bilgisayar ve 2 Satış Bilgisayarı",
+    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir",
+    "aylik": 1000,
+    "yillik": 7990,
+    "yillikAylikKarsiligi": 666,
+    "yillikTasarruf": 4010,
+    "besYillikToplam": 39950
+  },
+  {
+    "ad": "Tek Bilgisayar ve 2 Satış Bilgisayarı",
+    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir",
+    "aylik": 1750,
+    "yillik": 11990,
+    "yillikAylikKarsiligi": 999,
+    "yillikTasarruf": 9010,
+    "besYillikToplam": 59950
+  }
   ]
 }
