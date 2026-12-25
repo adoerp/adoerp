@@ -9,17 +9,19 @@
     "eposta": "adougles92@gmail.com"
   },
   "moduller": [
-    { "simge": "💰", "ad": "Satış Modülü", "ekranlar": "Satış Ekranı · Hızlı Satış Ekranı · Gelişmiş Arama" },
-    { "simge": "📦", "ad": "Stok Modülü", "ekranlar": "Stok Kartları · Etiket · Sipariş Listesi" },
-    { "simge": "👤", "ad": "Cari Modülü", "ekranlar": "Müşteri / Tedarikçi · Borç / Alacak · WhatsApp Hatırlatma" },
-    { "simge": "💵", "ad": "Kasa Modülü", "ekranlar": "Gün Sonu (Z) · Kasa Hareketleri · Personel" },
-    { "simge": "📄", "ad": "Rapor Modülü", "ekranlar": "Genel Pano · PDF Raporlar · Log Takip" },
+    { "simge": "💰", "ad": "Satış", "ekranlar": "Satış Ekranı · Hızlı Satış Ekranı · Gelişmiş Arama" },
+    { "simge": "📦", "ad": "Stok", "ekranlar": "Stok Kartları · Etiket · Sipariş Listesi" },
+    { "simge": "👤", "ad": "Cari", "ekranlar": "Müşteri / Tedarikçi · Borç / Alacak · WhatsApp Hatırlatma" },
+    { "simge": "💵", "ad": "Kasa", "ekranlar": "Gün Sonu (Z) · Kasa Hareketleri · Personel" },
+    { "simge": "📄", "ad": "Rapor", "ekranlar": "Genel Pano · PDF Raporlar · Log Takip" },
+    { "simge": "🛠️", "ad": "İşçilik", "ekranlar": "İşçilik Girişi · Dış İşçilik · Dış İşçilik Kararı" },
+    { "simge": "🖨️", "ad": "Çıktı ve Form", "ekranlar": "Satış Fişi · PDF Çıktı · Form Yazdırma" },
     { "simge": "⚙️", "ad": "Sistem", "ekranlar": "Yedekleme · Kullanıcı / Yetki · Excel Aktarım" }
   ],
   "paketler": [
     {
       "ad": "Tek PC",
-      "aciklama": "Tek bilgisayarda tüm modüller",
+      "aciklama": "Tek bilgisayarda tüm özellikler",
       "aylik": 800,
       "yillik": 8000,
       "besYillikToplam": 30000
