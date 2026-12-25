@@ -15,5 +15,14 @@
     "metin": "Güncelleme, yeni özellik ve kampanya haberlerini artık buradan paylaşacağız."
     ,
     "tarih": "2026-12-15"
-  }
+  },
+  {
+  "id": "2026-12-25-fiyatlar",
+  "tur": "fiyat",
+  "baslik": "Fiyatlarımız",
+  "metin": "Aylık, yıllık ve 5 yıllık lisans fiyatlarını görmek için tıklayın.",
+  "tarih": "2026-12-25",
+  "sabit": true,
+  "popup": "fiyatlar"
+ }
 ]
