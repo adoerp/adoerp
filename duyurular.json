@@ -1,6 +1,6 @@
 [
   {
-    "id": "2026-12-18-guncelleme",
+    "id": "2026-12-25-guncelleme",
     "tur": "guncelleme",
     "baslik": "Sürüm 1.0.2 yayınlandı",
     "metin": "Yazıcı seçimi ve etiket basımı iyileştirildi. Güncellemek yeni exe ile kurul yapın.",
@@ -9,7 +9,7 @@
     "sabit": true
   },
   {
-    "id": "2026-12-15-ozellik",
+    "id": "2026-12-25-ozellik",
     "tur": "ozellik",
     "baslik": "Ana menüde Duyurular yayında",
     "metin": "Güncelleme, yeni özellik ve kampanya haberlerini artık buradan paylaşacağız."
