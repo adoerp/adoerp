@@ -10,18 +10,18 @@
       "aciklama": "Tek bilgisayarda tüm modüller",
       "aylik": 800,
       "yillik": 8000,
-      "besYilPlaniYillik": 29.999
+      "besYilPlaniYillik": 30000
     },
     {
       "ad": "Ana PC + 2 PC",
-      "aciklama": "Ana bilgisayar ve 2 ek bilgisayar",
+      "aciklama": "Ana bilgisayar ve 2 Ek bilgisayar (Eklerde Sadece Satış)",
       "aylik": 1000,
       "yillik": 10000,
-      "besYilPlaniYillik": 36500
+      "besYilPlaniYillik": 36000
     },
     {
       "ad": "Ana PC + 5 PC",
-      "aciklama": "Ana bilgisayar ve 5 ek bilgisayar",
+      "aciklama": "Ana bilgisayar ve 5 Ek bilgisayar (Eklerde Sadece Satış)",
       "aylik": 1750,
       "yillik": 17500,
       "besYilPlaniYillik": 46500
