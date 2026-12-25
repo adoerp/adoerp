@@ -1,0 +1,30 @@
+{
+  "paraBirimi": "₺",
+  "kdvNotu": "+ KDV",
+  "indirimCarpani": 1.32,
+  "etiket": "Açılışa özel",
+  "link": "https://example.com/iletisim",
+  "paketler": [
+    {
+      "ad": "Tek PC",
+      "aciklama": "Tek bilgisayarda tüm modüller",
+      "aylik": 500,
+      "yillik": 5000,
+      "besYilPlaniYillik": 4000
+    },
+    {
+      "ad": "Ana PC + 2 PC",
+      "aciklama": "Ana bilgisayar ve 2 ek bilgisayar",
+      "aylik": 900,
+      "yillik": 9000,
+      "besYilPlaniYillik": 7200
+    },
+    {
+      "ad": "Ana PC + 5 PC",
+      "aciklama": "Ana bilgisayar ve 5 ek bilgisayar",
+      "aylik": 1500,
+      "yillik": 15000,
+      "besYilPlaniYillik": 12000
+    }
+  ]
+}
