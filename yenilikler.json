@@ -13,7 +13,8 @@
         { "tur": "yeni", "metin": "POS cihazı entegrasyonları + ÖKC: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
         { "tur": "yeni", "metin": "Otomatik güncelleme: \"Yeni sürüm var\" bildirimi ve tek tıkla güncelleme." },
         { "tur": "yeni", "metin": "Bulut yedek: şifreli yedeğin buluta kopyalanması, 30 günlük geçmiş." },
-        { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." }
+        { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." },
+        { "tur": "yeni", "metin": "Stok sayım ve eksik fazla stok takibi" }
       ]
     },
     {
