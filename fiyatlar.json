@@ -29,8 +29,8 @@
     "besYillikToplam": 32450
   },
   {
-    "ad": "Tek Bilgisayar ve 2 Satış Bilgisayarı",
-    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir",
+    "ad": "+2 Satış Bilgisayarı",
+    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir, Kullanıcı sayısı sınırsızdır.",
     "aylik": 1000,
     "yillik": 7990,
     "yillikAylikKarsiligi": 666,
@@ -38,8 +38,8 @@
     "besYillikToplam": 39950
   },
   {
-    "ad": "Tek Bilgisayar ve 2 Satış Bilgisayarı",
-    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir",
+    "ad": "+5 Satış Bilgisayarı",
+    "aciklama": "Diğer bilgisayarlardan satış kaydı gönderilir,Kullanıcı sayısı sınırsızdır.",
     "aylik": 1750,
     "yillik": 11990,
     "yillikAylikKarsiligi": 999,
