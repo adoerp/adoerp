@@ -24,5 +24,12 @@
   "tarih": "2026-12-25",
   "sabit": true,
   "popup": "fiyatlar"
- }
+ },
+    {
+    "id": "2026-12-25-ozellik",
+    "tur": "ozellik",
+    "baslik": "5 müşteri getir,  1 sene yıllık kullanım hediye..",
+    "metin": "5 müşteri getir,  1 sene yıllık kullanım hediye.",
+    "tarih": "2026-12-15"
+  }
 ]
