@@ -10,17 +10,16 @@
       "durum": "Planlanan",
       "ozet": "Sıradaki sürümde üzerinde çalışılacak başlıklar. İstek ve önerilerinizi \"Bir istekte bulun\" ile iletebilirsiniz.",
       "maddeler": [
-        { "tur": "yeni", "metin": "POS cihazı entegrasyonları + ÖKC: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
+        { "tur": "yeni", "metin": "POS cihazı entegrasyonları: satış tutarının POS cihazına ve yazar kasaya gönderilmesi." },
         { "tur": "yeni", "metin": "Otomatik güncelleme: \"Yeni sürüm var\" bildirimi ve tek tıkla güncelleme." },
         { "tur": "yeni", "metin": "Bulut yedek: şifreli yedeğin buluta kopyalanması, 30 günlük geçmiş." },
-        { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." },
-        { "tur": "yeni", "metin": "Stok sayım ve eksik fazla stok takibi" }
+        { "tur": "yeni", "metin": "Çevrimiçi lisans: lisansın internet üzerinden doğrulanması ve uzatılması." }
       ]
     },
     {
       "surum": "1.0.2",
-      "durum": "Yayında",
-      "ozet": "Excel'den veri aktarımı, ek bilgisayardan satış ve Hızlı Satış'ta ürün görselleri.",
+      "tarih": "2026-12-28",
+      "ozet": "Excel'den veri aktarımı, diğer bilgisayardan satış ve stok önerisi, Hızlı Satış'ta ürün görselleri, WhatsApp ve cari kartı iyileştirmeleri.",
       "maddeler": [
         { "tur": "yeni", "metin": "Veri Aktarım Sihirbazı: Cari / Tedarikçi › Marj › Stok › Satış › Borç adımlarıyla Excel'den tek yolculukta aktarım (Ayarlar › Sistem)." },
         { "tur": "yeni", "metin": "Akıllı Excel aktarımı: Cari, Stok ve Satış dosyalarında sütunlar otomatik eşleşir, hatalı satırlar aktarımdan önce gösterilir." },
@@ -36,7 +35,36 @@
         { "tur": "iyilestirme", "metin": "Excel dosyası üzerine yazılmadan önce (stok ve aktarım dosyaları) otomatik yedek alınır." },
         { "tur": "iyilestirme", "metin": "PDF raporlarında yazı tipi ve düzen iyileştirmeleri." },
         { "tur": "iyilestirme", "metin": "Ayarlar ekranında sol menü daha derli toplu." },
-        { "tur": "duzeltme", "metin": "Eski Windows sürümlerinde bazı simgelerin kutu (▯) olarak görünmesi düzeltildi (gömülü emoji yazı tipi)." }
+        { "tur": "duzeltme", "metin": "Eski Windows sürümlerinde bazı simgelerin kutu (▯) olarak görünmesi düzeltildi (gömülü emoji yazı tipi)." },
+        { "tur": "duzeltme", "metin": "Uzak masaüstünden açılınca animasyonlar varsayılan olarak kapalı gelir (takılma düzeltildi); Ayarlar › Görünüm'den açılabilir." },
+        { "tur": "iyilestirme", "metin": "Fiyatlarımız ekranı: WhatsApp düğmeleri gerçek WhatsApp simgesiyle; paketlerde İşçilik ile Çıktı ve Form da listelenir, ek istekler \"Ek özellik talebi\" ile iletilir." },
+        { "tur": "iyilestirme", "metin": "Fiyatlarımız ekranı: dönemler 6 Aylık / Yıllık / 5 Yıllık; 5 Yıllık'ta toplam fiyat doğrudan yazılır, altında \"Yılda … ₺ avantaj\" görünür." },
+        { "tur": "iyilestirme", "metin": "Satış ekranı › Taslak ekle: ↻ Yenile düğmesi; diğer bilgisayarlardan gelen taslaklar beklemeden listeye gelir; son yenileme saati görünür." },
+        { "tur": "iyilestirme", "metin": "Ayarlar › Kullanıcılar: seçilen kullanıcı tipine verilemeyen yetkiler listede hiç görünmez; tip değişince liste kendiliğinden güncellenir. Yetkiler başlığının yanında kaç yetkinin gizlendiği \"Gizlenen yetki (X)\" olarak yazar; ⓘ üzerine gelince de görünür." },
+        { "tur": "yeni", "metin": "Borç / Alacak Yönetimi ve cari Borç / Alacak ekranı: SMS ile gönderim düğmesi eklendi (Yakında). Talep edilirse ek ücretle açılır; ücret çalışılacak SMS firmasına göre belirlenir." },
+        { "tur": "iyilestirme", "metin": "Borç / Alacak ekranlarındaki WhatsApp düğmeleri gerçek WhatsApp simgesiyle görünür." },
+        { "tur": "iyilestirme", "metin": "WhatsApp ile borç hatırlatma: bilgisayarda WhatsApp uygulaması kuruluysa sohbetler tek WhatsApp penceresinde açılır; toplu gönderimde her cari için yeni tarayıcı sekmesi açılmaz. Uygulama yoksa eskisi gibi WhatsApp Web kullanılır." },
+        { "tur": "duzeltme", "metin": "WhatsApp ile gönderirken \"uygulamayı aç\" ara ekranı çıkmaz; tarayıcıda açık WhatsApp Web'de doğrudan mesaj ekranı açılır." },
+        { "tur": "duzeltme", "metin": "Cari kartında il, ilçe, mahalle, cadde, posta kodu ve kapı no kaydedilmiyordu; artık kaydedilir ve kart görüntülenirken düzenleme ekranındaki tüm bilgiler (vade günü, risk limitleri dahil) görünür." },
+        { "tur": "iyilestirme", "metin": "Cari kartında Düzenle, bastığınız sekmede açılır; kayıttan sonra kart aynı sekmede görüntüleme modunda açık kalır, mesajda cari adı yazar." },
+        { "tur": "duzeltme", "metin": "Cari kartı kayıttan sonra boş görünüyordu; düzeltildi. Tedarikçi kartında vade günü ve risk limiti gösterilmez; dış işlem seçeneği yalnız cari kartındadır. Kart görüntüleme sekmeleri düzenleme ekranıyla aynı yerleşime getirildi." },
+        { "tur": "yeni", "metin": "Diğer bilgisayardan yeni stok önerisi: Stok › Yeni Stok ile kart, görseller ve mevcut bir tedarikçiden ilk giriş girilip ana bilgisayara gönderilir. Ana bilgisayarda 🔔 bildirimine ve Stok ekranındaki şeride düşer; Ekle denince bilgiler dolu yeni stok ekranı açılır. Eklenene kadar stok satılamaz; sonuç diğer bilgisayara bildirim olarak gelir." },
+        { "tur": "duzeltme", "metin": "Diğer bilgisayardan gelen stok önerisinde ürün grubu boş gelebiliyordu: artık grupsuz öneri gönderilmez; önerideki grup bu bilgisayarda yoksa Ekle denince açıkça uyarılır ve grup alanı işaretlenir." },
+        { "tur": "iyilestirme", "metin": "Stok ekranındaki yeni stok önerileri şeridi yenilendi: her öneri ayrı satırda, Ekle / Eklenmesin / Okundu düğmeleri aynı boyda ve daha okunaklı." },
+        { "tur": "duzeltme", "metin": "Satış Girişi'nde taslak eklenmişken cari değiştirilince farklı cari ve müşteri taslakları aynı satışta birikebiliyordu: artık 'eklenen taslaklar ve tüm satırlar kalkacak' onayı sorulur; Evet denirse satırlar temizlenir, Hayır denirse seçim eski haline döner." },
+        { "tur": "yeni", "metin": "Perakende müşteri taslakları eklenirken müşteri adı ve telefonu boşsa taslaktan dolar; ekrandakinden farklıysa 'Ekrandaki ile / Taslaktaki ile devam / Vazgeç' diye sorulur." },
+        { "tur": "yeni", "metin": "Satış Girişi: + düğmesine uzun basınca Satış Listesi yalnız taslaklarla, Getir düğmesine uzun basınca Satış Listesi açılır; cari bilgisi düğmesine uzun basınca carinin borç / alacak ekranı açılır." },
+        { "tur": "iyilestirme", "metin": "Satış Girişi: Temizle düğmesi ekranda temizlenecek bir bilgi varsa yeşile döner; Temizle tarihi de bugüne getirir, seçili cariyi ve Cari işaretini kaldırır." },
+        { "tur": "yeni", "metin": "Satış Girişi'nde taslak ekle (+) düğmesinin köşesinde, bekleyen taslak varsa kırmızı nokta görünür; üzerine gelince kaç taslak olduğu yazar." },
+        { "tur": "iyilestirme", "metin": "Taslak ekle penceresinde bu satışa eklenen taslaklar kart olarak (müşteri / cari, tutar, gönderen bilgisayar) görünür; 'Tümünü kaldır' ile onaylanarak hepsi kaldırılabilir." },
+        { "tur": "iyilestirme", "metin": "Stok önerisi bildirimi ortaktır: Stok ekranında okununca 🔔 bildirimlerinde de okunmuş görünür." },
+        { "tur": "duzeltme", "metin": "Diğer bilgisayar: aynı anda iki eşitleme çalışınca (otomatik ve \"Şimdi eşitle\") bir taslak ana bilgisayarda iki kez görünebiliyordu; düzeltildi." },
+        { "tur": "duzeltme", "metin": "Diğer bilgisayar: ortak klasöre parolasız bırakılan bir dosya taslakları iptal görünür yapabiliyordu; artık yalnız ana bilgisayarın şifreli kaydı uygulanır." },
+        { "tur": "duzeltme", "metin": "Diğer bilgisayarda Stok ekranı, yönetici girişinde de yalnız görüntüleme ve yeni stok önerisi içindir; mal girişi, kart düzenleme, pasife alma, Excel ve marj kapalıdır (bu kayıtlar ana bilgisayara gitmiyordu)." },
+        { "tur": "duzeltme", "metin": "Ana bilgisayarda pasife alınan stok ve müşteri, diğer bilgisayarda da pasif olur; ana bilgisayarda silinen taslak diğer bilgisayarda iptal görünür." },
+        { "tur": "iyilestirme", "metin": "Aynı taslak iki bilgisayarda birden değişirse, değişikliği geçerli olmayan bilgisayara da 🔔 bildirim gider." },
+        { "tur": "iyilestirme", "metin": "Ortak klasör kendini temizler: eski taslak sürümleri 1 gün, satışa dönüşmüş / iptal taslaklar ve işlenmiş öneriler 30 gün sonra silinir." },
+        { "tur": "iyilestirme", "metin": "Bilgisayarlar arasında saat farkı varsa Diğer Bilgisayar ekranında uyarı çıkar; bilgisayar adı değişince ana bilgisayarda da güncellenir; bekleyen taslak uyarısı her dakika tekrarlanmaz." }
       ]
     },
     {
